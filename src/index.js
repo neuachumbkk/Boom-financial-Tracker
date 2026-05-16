@@ -21,7 +21,7 @@ async function startServer() {
 
     const app = createApp();
 
-    // 🚀 https://n-y8wd.onrender.com/api/keep-alive
+    // 🚀 https://boom-financial-tracker.onrender.com/api/keep-alive
     app.get('/api/keep-alive', async (req, res) => {
         try {
             console.log('⏰ [Keep-Alive] กำลังรับแรงกระตุ้นจาก cron-job.org...');
